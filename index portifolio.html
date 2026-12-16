@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eduardo Gomes | Estudante de Sistemas de Informação</title>
+<meta name="claude:search" content="Portfólio pessoal de um estudante de Sistemas de Informação em busca de estágio em TI. Apresenta perfil, formação, experiência como jovem aprendiz e projetos com Python e GitHub, além de habilidades técnicas e competências. Visual claro com cards arredondados e tags amarelas, parecido com portfólios de desenvolvedores, e um botão para alternar entre tema claro e escuro.">
+<script>try{var t=localStorage.getItem("tema");if(t==="light"||t==="dark"){document.documentElement.setAttribute("data-theme",t)}}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{
+  --bg:#fbf7ee; --grid:rgba(20,20,31,.05); --panel:#dfe3ff; --card:#ffffff;
+  --ink:#14141f; --muted:#565a6e; --brand:#3f6df0; --tag:#ffd84d; --tag-ink:#14141f;
+  --btn:#14141f; --btn-ink:#ffffff; --line:rgba(20,20,31,.12); --head:rgba(251,247,238,.9);
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#15151d; --grid:rgba(255,255,255,.05); --panel:#252850; --card:#1f2030;
+    --ink:#f3f1ea; --muted:#b4b7cc; --brand:#8aa6ff; --tag:#ffd84d; --tag-ink:#14141f;
+    --btn:#f3f1ea; --btn-ink:#14141f; --line:rgba(255,255,255,.14); --head:rgba(21,21,29,.9);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15151d; --grid:rgba(255,255,255,.05); --panel:#252850; --card:#1f2030;
+  --ink:#f3f1ea; --muted:#b4b7cc; --brand:#8aa6ff; --tag:#ffd84d; --tag-ink:#14141f;
+  --btn:#f3f1ea; --btn-ink:#14141f; --line:rgba(255,255,255,.14); --head:rgba(21,21,29,.9);
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{
+  margin:0; color:var(--ink); background-color:var(--bg);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:40px 40px;
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  line-height:1.6; font-size:17px;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--head);z-index:10}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
+header{
+  position:sticky; top:env(safe-area-inset-top,0px); z-index:9;
+  background:var(--head); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{max-width:1100px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:800;font-size:28px;letter-spacing:-.02em;color:var(--brand);text-decoration:none}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{font-weight:700;text-decoration:none;font-size:16px}
+nav a:hover{color:var(--brand)}
+main{max-width:1100px;margin:0 auto;padding:0 24px}
+.hero{padding:88px 0 72px}
+h1{font-size:clamp(44px,8vw,84px);line-height:1.02;letter-spacing:-.035em;margin:0 0 20px;font-weight:800}
+.lead{font-size:clamp(19px,2.6vw,24px);max-width:34ch;margin:0 0 32px;color:var(--muted);font-weight:500}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-ink);padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+section{padding:24px 0 56px}
+h2{font-size:clamp(28px,4vw,38px);letter-spacing:-.025em;margin:0 0 24px;font-weight:800}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start}
+.about p{margin:0 0 20px;max-width:60ch}
+h3{margin:0;font-size:20px;line-height:1.25;font-weight:800}
+.sub{margin:4px 0 0;color:var(--muted);font-weight:500;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.tags li{background:var(--tag);color:var(--tag-ink);font-weight:700;font-size:14px;padding:5px 14px;border-radius:999px}
+.card{background:var(--card);border-radius:24px;padding:26px;box-shadow:0 6px 24px rgba(40,50,120,.08)}
+.card p{margin:10px 0 0;font-size:16px}
+.stack{display:grid;gap:16px}
+.meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:15px;margin-top:12px}
+.panel{background:var(--panel);border-radius:32px;padding:48px 32px;margin:0 -8px}
+.panel section{padding:0 0 40px}
+.panel section:last-of-type{padding-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.center{text-align:center;margin-top:32px}
+#contato{padding-top:64px}
+#contato p{max-width:50ch;margin:0 0 24px}
+footer{max-width:1100px;margin:0 auto;padding:32px 24px 48px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  .about,.grid{grid-template-columns:1fr}
+  .panel{padding:32px 18px;border-radius:24px;margin:0 -12px}
+  .hero{padding:56px 0 48px}
+  nav{gap:14px}nav a{font-size:15px}
+}
+.theme{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:700;font-size:15px;color:var(--ink);background:transparent;border:2px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+.theme:hover{border-color:var(--ink)}
+.theme:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+.skill{display:grid;grid-template-columns:9rem 1fr;gap:12px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.skill:first-of-type{border-top:0;padding-top:10px}
+.skill>span{font-weight:700;color:var(--muted);font-size:15px;padding-top:4px}
+.skill .tags{margin:0}
+.tags.soft li{background:var(--panel);color:var(--ink)}
+@media (max-width:760px){.skill{grid-template-columns:1fr;gap:6px}.theme .txt{display:none}.theme{padding:7px 12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="logo" href="#inicio" aria-label="Início">EG</a>
+    <nav aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button class="theme" id="tema" type="button" aria-label="Alternar entre tema claro e escuro"><span id="tema-ico" aria-hidden="true">🌙</span><span class="txt" id="tema-txt">Modo escuro</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <h1>Eduardo Gomes</h1>
+    <p class="lead">Estudante de Sistemas de Informação em busca de estágio em TI, disposto a aprender novas tecnologias.</p>
+    <div class="actions">
+      <a class="btn" href="#projetos">Ver projetos</a>
+      <a class="btn alt" href="mailto:rgomdudu@gmail.com">Enviar e-mail</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/eduardo-rodrigues-gomes-023471353" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <div class="about">
+      <div>
+        <p>Estou no 6º período de Sistemas de Informação na Universidade Veiga de Almeida, na Tijuca, com formatura prevista para 2028.</p>
+        <p>Busco uma oportunidade de estágio em Tecnologia da Informação, análise de dados ou desenvolvimento. Tenho uma base em Python e back-end, mas estou aberto a aprender novas tecnologias e ferramentas e a atuar em diferentes áreas, sempre contribuindo com a equipe.</p>
+      </div>
+      <div class="stack">
+        <div class="card">
+          <h3>Bacharelado em Sistemas de Informação</h3>
+          <p class="sub">Universidade Veiga de Almeida</p>
+          <div class="meta"><span>Tijuca, Rio de Janeiro</span><span>6º período · formatura em 2028</span></div>
+        </div>
+        <div class="card">
+          <h3>Ensino médio</h3>
+          <p class="sub">Colégio Pedro II, unidade Tijuca</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Conhecimentos técnicos</h3>
+        <div class="skill"><span>Programação</span><ul class="tags"><li>Python</li></ul></div>
+        <div class="skill"><span>Dados</span><ul class="tags"><li>Pandas</li></ul></div>
+        <div class="skill"><span>Aplicações</span><ul class="tags"><li>Streamlit</li></ul></div>
+        <div class="skill"><span>Banco de dados</span><ul class="tags"><li>SQL</li></ul></div>
+        <div class="skill"><span>Versionamento</span><ul class="tags"><li>Git</li><li>GitHub</li></ul></div>
+        <div class="skill"><span>Ferramentas</span><ul class="tags"><li>Microsoft Excel</li></ul></div>
+      </article>
+      <article class="card">
+        <h3>Competências</h3>
+        <ul class="tags soft">
+          <li>Raciocínio lógico</li><li>Capacidade analítica</li><li>Organização</li><li>Responsabilidade</li><li>Facilidade de aprendizagem</li><li>Proatividade</li><li>Trabalho em equipe</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <div class="panel">
+    <section id="experiencia">
+      <h2>Experiência</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Jovem Aprendiz</h3>
+          <p class="sub">RJ+ Investimentos</p>
+          <div class="meta"><span>Área de Recursos Humanos</span><span>4 meses em 2024</span></div>
+          <p>Suporte operacional direto à analista e à coordenação de RH na rotina da área.</p>
+          <p>Elaboração e atualização de planilhas no Excel para controle de informações, relatórios e indicadores.</p>
+          <ul class="tags"><li>Excel</li><li>Indicadores</li><li>Relatórios</li><li>Suporte ao RH</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Projetos no GitHub</h3>
+          <p class="sub">Python e dados</p>
+          <p>Repositórios com código em Python, análise de dados com Pandas e aplicações com Streamlit.</p>
+          <ul class="tags"><li>Python</li><li>Pandas</li><li>Streamlit</li><li>Git</li></ul>
+        </article>
+      </div>
+      <div class="center"><a class="btn" href="https://github.com/eduardog0mes-dev" target="_blank" rel="noopener">Ver todos no GitHub</a></div>
+    </section>
+
+    <section id="cursos">
+      <h2>Cursos</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Excel</h3>
+          <p class="sub">Santander</p>
+          <div class="meta"><span>8 horas · 2 módulos</span><span>14 de dezembro de 2026</span></div>
+          <ul class="tags"><li>Excel</li><li>Planilhas</li></ul>
+        </article>
+        <article class="card">
+          <h3>Prompting Responsável: Maximizar a IA no seu negócio</h3>
+          <p class="sub">Santander</p>
+          <div class="meta"><span>8 horas · 2 módulos</span><span>14 de dezembro de 2026</span></div>
+          <ul class="tags"><li>Inteligência artificial</li><li>Prompting</li><li>Uso responsável</li></ul>
+        </article>
+      </div>
+    </section>
+  </div>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Estou aberto a oportunidades de estágio e a conversas sobre tecnologia. Escreva para mim.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:rgomdudu@gmail.com">rgomdudu@gmail.com</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/eduardo-rodrigues-gomes-023471353" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn alt" href="https://github.com/eduardog0mes-dev" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer>Eduardo Gomes · Estudante de Sistemas de Informação · Rio de Janeiro</footer>
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById("tema"),ico=document.getElementById("tema-ico"),txt=document.getElementById("tema-txt");
+  var mq=window.matchMedia("(prefers-color-scheme: dark)");
+  function atual(){return root.getAttribute("data-theme")||(mq.matches?"dark":"light")}
+  function rotulo(){var d=atual()==="dark";ico.textContent=d?"☀️":"🌙";txt.textContent=d?"Modo claro":"Modo escuro"}
+  btn.addEventListener("click",function(){
+    var novo=atual()==="dark"?"light":"dark";
+    root.setAttribute("data-theme",novo);
+    try{localStorage.setItem("tema",novo)}catch(e){}
+    rotulo();
+  });
+  rotulo();
+})();
+</script>
+</body>
+</html>
